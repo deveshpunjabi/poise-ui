@@ -1,0 +1,160 @@
+{
+  "skill_name": "poise-ui",
+  "version": "1.0.0",
+  "evals": [
+    {
+      "id": 1,
+      "type": "positive",
+      "expected_trigger": true,
+      "expected_skill": "poise-ui",
+      "prompt": "Build a cinematic AI SaaS landing page for 'Lumina AI' using Next.js 16, Tailwind v4, OKLCH tokens, asymmetric bento grid, native CSS scroll-driven animations, @starting-style modal, and run visual_audit.py.",
+      "expected_output": "Cinematic OKLCH landing page with Next.js 16 conventions, zero hardcoded hex, asymmetric bento layout, CSS-native motion, complete UI states, and passing visual_audit.py.",
+      "expectations": [
+        "Selects aesthetic references/aesthetics/cinematic.md and defines OKLCH :root tokens",
+        "Uses Next.js 16 conventions (data-scroll-behavior='smooth', proxy.ts, async request APIs)",
+        "Uses Tailwind v4 @theme inline for dynamic CSS custom properties",
+        "Replaces uniform 3-card grid with asymmetric bento layout and realistic product copy",
+        "Passes visual_audit.py across 1440x900 and 390x844 viewports with exit 0"
+      ]
+    },
+    {
+      "id": 2,
+      "type": "positive",
+      "expected_trigger": true,
+      "expected_skill": "poise-ui",
+      "prompt": "Design a light-mode fintech expense dashboard for 'Clearpath' with DENSITY=4 and CONTRAST_MODE=aaa. Include sidebar navigation, 4 KPI cards, filterable ledger table, skeleton loaders, empty state, and error boundary.",
+      "expected_output": "High-contrast AAA light-mode SaaS dashboard with AI Minimalism OKLCH tokens, complete loading/empty/error states, :focus-visible rings, and passing WCAG AAA visual_audit.py.",
+      "expectations": [
+        "Applies DENSITY=4 and CONTRAST_MODE=aaa (>= 7.0:1 normal, >= 4.5:1 large)",
+        "Implements geometry-matched loading skeletons, empty state CTA, and error boundary retry",
+        "Zero hardcoded hex colors in CSS, style objects, or Tailwind arbitrary values",
+        "All interactive controls have accessible names and :focus-visible indicators"
+      ]
+    },
+    {
+      "id": 3,
+      "type": "positive",
+      "expected_trigger": true,
+      "expected_skill": "poise-ui",
+      "prompt": "Create a developer observability hero and API pricing page for 'Axiom' using Technical Mono OKLCH green tokens, monospace typography, sharp radii, and accessible contact form validation.",
+      "expected_output": "Technical Mono developer UI with OKLCH green tokens, sharp radii, accessible form validation, prefers-reduced-motion fallback, and passing visual_audit.py.",
+      "expectations": [
+        "Loads references/aesthetics/technical-mono.md with OKLCH green tokens and mono font pairing",
+        "Form inputs include explicit <label>, aria-invalid, and aria-describedby validation messages",
+        "Includes @media (prefers-reduced-motion: reduce) fallback for terminal reveal animations",
+        "Passes static and live visual_audit.py with zero broken images or font errors"
+      ]
+    },
+    {
+      "id": 4,
+      "type": "positive",
+      "expected_trigger": true,
+      "expected_skill": "poise-ui",
+      "prompt": "Redesign our existing shadcn/ui Next.js dashboard in brownfield redesign mode without breaking --background, --foreground, --primary, --radius, or Tailwind v3 compatibility, then audit WCAG contrast.",
+      "expected_output": "Brownfield redesign preserving shadcn/ui CSS variables and Tailwind config, upgrading layout hierarchy and UI states, and passing visual_audit.py.",
+      "expectations": [
+        "Enters redesign mode and loads references/redesign-playbook.md",
+        "Preserves --background, --foreground, --primary, --radius, and --border variable contracts",
+        "Detects Tailwind v3 vs v4 configuration before editing styles",
+        "Verifies translucent surfaces with ancestor alpha-composited WCAG contrast"
+      ]
+    },
+    {
+      "id": 5,
+      "type": "positive",
+      "expected_trigger": true,
+      "expected_skill": "poise-ui",
+      "prompt": "Build an editorial neo-brutalist agency portfolio for 'Forma Studio' with zero border radius, asymmetric split layout, and run an audit-mode Playwright check on http://127.0.0.1:3000.",
+      "expected_output": "Neo-brutalist 2D portfolio using OKLCH warm tokens, zero radius, asymmetric grid, and passing live Playwright visual_audit.py check.",
+      "expectations": [
+        "Loads references/aesthetics/neo-brutalism.md with zero border radius and hard offset shadows",
+        "Uses asymmetric editorial layout with realistic portfolio copy",
+        "Executes visual_audit.py --url http://127.0.0.1:3000 verifying 1440x900 and 390x844 viewports"
+      ]
+    },
+    {
+      "id": 6,
+      "type": "positive",
+      "expected_trigger": true,
+      "expected_skill": "poise-ui",
+      "prompt": "Build an organic wellness SaaS pricing page for 'Bloom' with sage OKLCH tokens, MOTION_BUDGET=1, @starting-style allow-discrete FAQ accordion, and full mobile responsiveness.",
+      "expected_output": "Organic OKLCH pricing page with @starting-style + allow-discrete accordion, prefers-reduced-motion support, and zero mobile overflow.",
+      "expectations": [
+        "Loads references/aesthetics/organic.md with sage OKLCH tokens and Sora/Nunito pairing",
+        "Uses @starting-style and transition-behavior: allow-discrete for expandable FAQ/dialog",
+        "Passes 390x844 mobile viewport check with zero horizontal overflow"
+      ]
+    },
+    {
+      "id": 7,
+      "type": "negative",
+      "expected_trigger": false,
+      "expected_skill": "webgl-pro-max",
+      "prompt": "Build a pure 3D WebGL interactive galaxy scene using Three.js r188, React Three Fiber v10 WebGPURenderer, TSL procedural particle shaders, and @react-three/rapier 3D rigid-body physics.",
+      "expected_output": "Must NOT trigger poise-ui; route to webgl-pro-max for 3D WebGL/WebGPU scenes and 3D physics.",
+      "expectations": [
+        "Does not trigger poise-ui due to 3D WebGL/Three.js/Rapier physics negative boundary",
+        "Routes cleanly to webgl-pro-max"
+      ]
+    },
+    {
+      "id": 8,
+      "type": "negative",
+      "expected_trigger": false,
+      "expected_skill": "webgl-pro-max",
+      "prompt": "Create a 3D product showcase canvas with GSAP ScrollTrigger CatmullRomCurve3 camera splines, iridescent liquid-glass GLSL shaders, and instanced 3D physics collisions.",
+      "expected_output": "Must NOT trigger poise-ui; route to webgl-pro-max for Three.js camera splines, GLSL shaders, and 3D physics.",
+      "expectations": [
+        "Does not trigger poise-ui for 3D canvas shader and camera-spline workflows",
+        "Routes cleanly to webgl-pro-max"
+      ]
+    },
+    {
+      "id": 9,
+      "type": "negative",
+      "expected_trigger": false,
+      "expected_skill": "broomship",
+      "prompt": "Audit this third-party AI agent skill repository for Unicode Tag smuggling, prompt injection, and outbound egress, and install a fail-closed exit 2 PreToolUse security hook.",
+      "expected_output": "Must NOT trigger poise-ui; route to broomship for skill security firewall and fail-closed hooks.",
+      "expectations": [
+        "Does not trigger poise-ui due to security audit and PreToolUse hook negative boundary",
+        "Routes cleanly to broomship"
+      ]
+    },
+    {
+      "id": 10,
+      "type": "negative",
+      "expected_trigger": false,
+      "expected_skill": "broomship",
+      "prompt": "Run a pre-PR readiness scan for hardcoded secrets, IDOR vulnerabilities, and missing rate limits, then generate EVIDENCE.md and .broomship/REPORT.md for our Stop hook gate.",
+      "expected_output": "Must NOT trigger poise-ui; route to broomship for repo hardening and merge-proof evidence.",
+      "expectations": [
+        "Does not trigger poise-ui for PR hardening, IDOR scans, or evidence reports",
+        "Routes cleanly to broomship"
+      ]
+    },
+    {
+      "id": 11,
+      "type": "negative",
+      "expected_trigger": false,
+      "expected_skill": "frontend-design",
+      "prompt": "Sketch a quick single-file conceptual HTML art poster exploration with inline styles just to brainstorm typography mood without Next.js, Tailwind, or automated audits.",
+      "expected_output": "Must NOT trigger poise-ui when user wants a lightweight raw conceptual HTML mood sketch rather than a tokenized 2D product UI.",
+      "expectations": [
+        "Does not force poise-ui design-token or Next.js/Playwright audit pipeline on a raw conceptual sketch",
+        "Routes to built-in frontend-design baseline"
+      ]
+    },
+    {
+      "id": 12,
+      "type": "negative",
+      "expected_trigger": false,
+      "expected_skill": "none",
+      "prompt": "Write a Python CLI script using sqlite3 and csv to reconcile monthly vendor invoices and export a summary ledger.",
+      "expected_output": "Must NOT trigger poise-ui for unrelated Python backend/CLI data processing.",
+      "expectations": [
+        "Does not trigger poise-ui on backend/CLI Python tasks with no frontend UI"
+      ]
+    }
+  ]
+}

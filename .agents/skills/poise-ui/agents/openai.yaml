@@ -1,0 +1,7 @@
+name: poise-ui
+version: "1.0.0"
+skill_path: "../SKILL.md"
+interface:
+  display_name: "Poise UI"
+  short_description: "Calibrated 2D frontend design system, OKLCH tokens, CSS-native motion, and fixed-viewport accessibility/contrast checks."
+  default_prompt: "Use poise-ui to design or redesign this 2D frontend with OKLCH tokens, complete UI states, and pass visual_audit.py."

@@ -1,0 +1,20 @@
+[project]
+name = "poise-ui"
+version = "1.0.0"
+description = "Calibrated 2D UI design system, OKLCH + Tailwind v4 tokens, and Playwright WCAG visual audit skill for coding agents."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0",
+  "playwright>=1.48",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = [
+  "playwright: live headless Chromium DOM and WCAG verification tests (require playwright)",
+]

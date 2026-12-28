@@ -1,0 +1,6 @@
+{
+  "name": "poise-ui",
+  "version": "1.0.0",
+  "description": "Use when building or redesigning 2D web UI, landing pages, portfolios, dashboards, OKLCH/Tailwind v4 tokens, or WCAG audits. Do NOT use for: 3D WebGL (webgl-pro-max) or PR hooks (broomship).",
+  "contextFileName": ".agents/skills/poise-ui/SKILL.md"
+}

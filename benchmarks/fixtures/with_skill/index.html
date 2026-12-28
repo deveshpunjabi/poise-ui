@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en" data-scroll-behavior="smooth">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Clearpath Ledger — poise-ui Treatment</title>
+  <style>
+    :root {
+      --bg: oklch(98.5% 0.003 255);
+      --surface: oklch(100% 0 0);
+      --surface-up: oklch(96% 0.004 255);
+      --fg: oklch(16% 0.012 260);
+      --fg-muted: oklch(46% 0.010 260);
+      --fg-dim: oklch(52% 0.009 260);
+      --primary: oklch(52% 0.160 258);
+      --primary-fg: oklch(99% 0.002 258);
+      --border: oklch(90% 0.006 260);
+      --r: 0.625rem;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--fg);
+      font-family: system-ui, -apple-system, sans-serif;
+      line-height: 1.6;
+      padding-top: 68px;
+    }
+    header {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      height: 56px;
+      padding: 0 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+    }
+    header a {
+      color: var(--fg);
+      text-decoration: none;
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      min-height: 32px;
+      padding: 4px 2px;
+    }
+    main { max-width: 1120px; margin: 0 auto; padding: 32px 20px; }
+    h1 { font-size: clamp(1.85rem, 1.2rem + 2.5vw, 3.25rem); letter-spacing: -0.03em; margin-bottom: 12px; }
+    p.lead { color: var(--fg-muted); max-width: 62ch; margin-bottom: 28px; }
+    .bento { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+    .panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--r);
+      padding: 20px;
+      transition: transform 180ms ease;
+    }
+    .dim { color: var(--fg-dim); font-size: 0.875rem; margin-top: 8px; }
+    label { display: block; font-size: 0.875rem; font-weight: 600; margin-bottom: 6px; }
+    input {
+      width: 100%;
+      padding: 10px 12px;
+      border: 1px solid var(--border);
+      border-radius: var(--r);
+      color: var(--fg);
+      background: var(--surface);
+      margin-bottom: 12px;
+    }
+    button {
+      background: var(--primary);
+      color: var(--primary-fg);
+      border: none;
+      border-radius: var(--r);
+      padding: 10px 16px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    :focus-visible { outline: 3px solid var(--primary); outline-offset: 2px; }
+    @media (prefers-reduced-motion: reduce) {
+      .panel { transition: none; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav aria-label="Primary"><a href="#main">Clearpath</a></nav>
+  </header>
+  <main id="main">
+    <h1>Treasury controls built for finance teams.</h1>
+    <p class="lead">Track multi-entity spend, reconcile invoices, and flag anomalies before month-end close.</p>
+    <section class="bento">
+      <article class="panel">
+        <h2>Cash Position</h2>
+        <p>$4,820,400 settled across 3 operating accounts.</p>
+        <p class="dim">Updated 2 minutes ago via bank feed</p>
+      </article>
+      <article class="panel">
+        <h2>Request Access</h2>
+        <form>
+          <label for="work-email">Work email</label>
+          <input id="work-email" type="email" aria-describedby="email-hint" placeholder="finance@clearpath.example" />
+          <p id="email-hint" class="dim">Single sign-on enabled for verified domains.</p>
+          <button type="submit">Create workspace</button>
+        </form>
+      </article>
+    </section>
+  </main>
+</body>
+</html>

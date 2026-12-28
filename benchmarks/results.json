@@ -1,0 +1,34 @@
+{
+  "benchmark": "poise-ui-baseline-vs-treatment",
+  "baseline": {
+    "exit_code": 1,
+    "status": "FAIL",
+    "errors": 31,
+    "warnings": 1,
+    "violation_rules": [
+      "broken-image",
+      "console-error",
+      "failed-local-response",
+      "hardcoded-hex",
+      "hardcoded-rgb-hsl",
+      "horizontal-overflow",
+      "img-missing-alt",
+      "input-missing-label",
+      "interactive-missing-name",
+      "liquid-glass-body-text",
+      "missing-focus-visible",
+      "missing-reduced-motion",
+      "non-semantic-clickable",
+      "wcag-contrast",
+      "wcag-target-size"
+    ]
+  },
+  "with_skill": {
+    "exit_code": 0,
+    "status": "PASS",
+    "errors": 0,
+    "warnings": 0,
+    "violation_rules": []
+  },
+  "verified": true
+}

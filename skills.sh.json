@@ -1,0 +1,12 @@
+{
+  "name": "poise-ui",
+  "version": "1.0.0",
+  "repository": "https://github.com/deveshpunjabi/poise-ui",
+  "license": "MIT",
+  "skills": [
+    {
+      "name": "poise-ui",
+      "path": ".agents/skills/poise-ui"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "poise-ui",
+  "version": "1.0.0",
+  "description": "Use when building or redesigning 2D web UI, landing pages, portfolios, dashboards, OKLCH/Tailwind v4 tokens, or WCAG audits. Do NOT use for: 3D WebGL (webgl-pro-max) or PR hooks (broomship).",
+  "author": {
+    "name": "deveshpunjabi",
+    "url": "https://github.com/deveshpunjabi"
+  },
+  "repository": "https://github.com/deveshpunjabi/poise-ui",
+  "license": "MIT",
+  "keywords": [
+    "frontend",
+    "ui-ux",
+    "oklch",
+    "tailwind-v4",
+    "accessibility"
+  ],
+  "skills": "./.agents/skills/poise-ui"
+}
